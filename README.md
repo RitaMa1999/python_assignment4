@@ -7,7 +7,12 @@ Analysis of J&J Market Express orders: why orders are not ready on time, whether
 ```
 python_assignment4/
 ├── code/
-│   └── Assignment4.ipynb   # all code and written answers, Parts 1–4
+│   └── Assignment4.ipynb                          # all code and written answers, Parts 1–4
+├── Data/
+│   ├── Data with new table and view/
+│   │   └── jj_market_express.duckdb               # submitted database: original tables + the tables and views I created
+│   └── raw data/
+│       └── jj_market_express.duckdb               # original file from A2L, unchanged
 └── README.md
 ```
 
@@ -26,7 +31,7 @@ The notebook was written and run in **Google Colab**.
 
 1. Open `code/Assignment4.ipynb` in Colab.
 2. For Part 4, switch to a GPU runtime first: *Runtime → Change runtime type → T4 GPU*.
-3. Run the first cells. They upgrade DuckDB (`pip install -U duckdb`) and ask you to upload `jj_market_express.duckdb`. The data file is provided with the course and is not included in this repository.
+3. Run the first cells. They upgrade DuckDB (`pip install -U duckdb`) and ask you to upload `jj_market_express.duckdb`. Upload the original file in `Data/raw data/` to re-run the notebook from scratch. The file in `Data/Data with new table and view/` already contains every table and view created in the notebook (`orders_clean`, `orders_context`, `moments`, `open_moments`, `store_load`, `features`, `train_moments`, `moments_d`, `open_moments_d`, `store_load_d`, `features_d`, `train_pickup`).
 4. After upgrading DuckDB, restart the session (*Runtime → Restart session*) and run the notebook from the top.
 
 Main packages: `duckdb` 2.x, `pandas`, `numpy`, `plotly`, `scikit-learn`, `torch`, `transformers`, `datasets`.
